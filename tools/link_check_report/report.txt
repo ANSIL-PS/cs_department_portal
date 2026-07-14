@@ -1,0 +1,53 @@
+Found 49 references
+
+calendar.php -> Academic_Calendar_Monthwise Editz-1.pdf -> Academic_Calendar_Monthwise Editz-1.pdf -> OK
+calendar.php -> notices.php -> notices.php -> OK
+calendar.php -> gallery.php -> gallery.php -> OK
+calendar.php -> contact.php -> contact.php -> OK
+index.php -> about.php -> about.php -> OK
+index.php -> calendar.php -> calendar.php -> OK
+index.php -> notices.php -> notices.php -> OK
+index.php -> bsc/index.php -> bsc\index.php -> OK
+index.php -> bca/index.php -> bca\index.php -> OK
+index.php -> notices.php -> notices.php -> OK
+index.php -> gallery.php -> gallery.php -> OK
+admin\dashboard.php -> manage_faculty.php -> admin\manage_faculty.php -> OK
+admin\dashboard.php -> manage_notices.php -> admin\manage_notices.php -> OK
+admin\dashboard.php -> manage_gallery.php -> admin\manage_gallery.php -> OK
+admin\dashboard.php -> logout.php -> admin\logout.php -> OK
+admin\edit_faculty.php -> manage_faculty.php -> admin\manage_faculty.php -> OK
+admin\edit_gallery.php -> manage_gallery.php -> admin\manage_gallery.php -> OK
+admin\edit_notice.php -> manage_notices.php -> admin\manage_notices.php -> OK
+admin\edit_resource.php -> manage_resources.php -> admin\manage_resources.php -> OK
+admin\manage_faculty.php -> dashboard.php -> admin\dashboard.php -> OK
+admin\manage_gallery.php -> dashboard.php -> admin\dashboard.php -> OK
+admin\manage_notices.php -> dashboard.php -> admin\dashboard.php -> OK
+admin\manage_resources.php -> upload_resource.php -> admin\upload_resource.php -> OK
+admin\manage_resources.php -> dashboard.php -> admin\dashboard.php -> OK
+admin\trash.php -> dashboard.php -> admin\dashboard.php -> OK
+bca\semester.php -> bca/index.php -> bca\index.php -> OK
+bsc\semester.php -> bsc/index.php -> bsc\index.php -> OK
+includes\footer.php -> index.php -> index.php -> OK
+includes\footer.php -> about.php -> about.php -> OK
+includes\footer.php -> faculty.php -> faculty.php -> OK
+includes\footer.php -> notices.php -> notices.php -> OK
+includes\footer.php -> calendar.php -> calendar.php -> OK
+includes\footer.php -> gallery.php -> gallery.php -> OK
+includes\footer.php -> contact.php -> contact.php -> OK
+includes\footer.php -> assets/js/animations.js -> assets\js\animations.js -> OK
+includes\header.php -> assets/css/style.css -> assets\css\style.css -> OK
+includes\navbar.php -> index.php -> index.php -> OK
+includes\navbar.php -> assets/images/logo.png -> assets\images\logo.png -> OK
+includes\navbar.php -> index.php -> index.php -> OK
+includes\navbar.php -> about.php -> about.php -> OK
+includes\navbar.php -> faculty.php -> faculty.php -> OK
+includes\navbar.php -> gallery.php -> gallery.php -> OK
+includes\navbar.php -> bca/index.php -> bca\index.php -> OK
+includes\navbar.php -> bsc/index.php -> bsc\index.php -> OK
+includes\navbar.php -> calendar.php -> calendar.php -> OK
+includes\navbar.php -> fyugp.php -> fyugp.php -> OK
+includes\navbar.php -> notices.php -> notices.php -> OK
+includes\navbar.php -> contact.php -> contact.php -> OK
+includes\navbar.php -> search.php -> search.php -> OK
+
+Missing references:
